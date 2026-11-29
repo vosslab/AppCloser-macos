@@ -1,10 +1,19 @@
-
+# === UNIVERSAL === [PROPAGATED - LOCAL EDITS OVERWRITTEN]
 .DS_Store
-report_*.txt
-
-# === UNIVERSAL ===
-output*/
+/node_modules/
+/.env
+/report_*.txt
+/output*/
+/generated/
+/graphify-out/
 _temp*.?*
+/temp/
+/tests/_temp/
 /OTHER_REPOS/
 /LOCAL_ONLY/
 
+# -------------------- LOCAL REPOSITORY RULES --------------------
+# ADD YOUR CUSTOM IGNORES BELOW
+# Propagation preserves this section.
+
+report_*.txt
