@@ -2,7 +2,28 @@
 
 ## 2026-11-29
 
+### Additions and New Features
+
+- Modernized AppCloser around the current SwiftUI window, toolbar, bottom glass action bar, and
+  accessible app-selection workflow.
+- Replaced name-based AppleScript quitting with normal quit requests for the exact selected running
+  applications and status that remains visible until every request completes.
+- Added editable source artwork for the application icon and refreshed the shipped icon assets.
+
+### Behavior or Interface Changes
+
+- AppCloser now preserves selections across a refresh and stays open when an app remains running
+  after a quit request.
+- Menu bar apps remain opt-in and regular apps remain selected by default.
+
 ### Fixes and Maintenance
+
+- Restored red and green checklist rows for apps marked to quit or stay open.
+- Documented the approved native launch and screenshot workflow in AGENTS.md.
+- Updated release and debug launch paths for current Swift Package Manager output locations and
+  added local signing for the assembled release bundle.
+- Refreshed the README, agent guidance, and active modernization plan.
+- Removed an unused PyPI uploader that exceeded the repository source-file size limit.
 
 - Synchronized shared style guides, tests, and repository support files from the starter template.
 

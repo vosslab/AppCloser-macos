@@ -17,3 +17,5 @@ _temp*.?*
 # Propagation preserves this section.
 
 report_*.txt
+/.build/
+/AppCloser.app/
